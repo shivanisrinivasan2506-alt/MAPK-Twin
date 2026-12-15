@@ -1,0 +1,6 @@
+:root {
+  --teal:#4FC3D6; --ink:#EEF1FA; --muted:#B3BAD6; --line:#363866; --card:#23244A; --blue:#2E9BEA;
+  --chip:rgba(35,36,74,.72); --label:#B3BAD6; --tag:#33376B; --btn-bg:#2B2D5A; --btn-line:#44477D;
+  --shadow:0 1px 3px rgba(0,0,0,.35), 0 8px 26px rgba(0,0,0,.25);
+  --bg:linear-gradient(135deg,#14213F 0%,#241F4D 52%,#3A2A66 100%);
+}

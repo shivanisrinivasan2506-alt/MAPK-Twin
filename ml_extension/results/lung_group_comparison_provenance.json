@@ -1,0 +1,26 @@
+{
+  "feature_table": "/mnt/data/MAPK-Twin-v0.2.5-Lung-Comparison/ml_extension/data/processed/cell_line_mutation_features.csv",
+  "histology_metadata_file_present": true,
+  "n_feature_rows": 1026,
+  "unmatched_heldout_model_ids": [],
+  "category_counts": [
+    {
+      "category": "All cell lines",
+      "n_cell_lines": 1026
+    },
+    {
+      "category": "Lung tissue \u2014 all histologies",
+      "n_cell_lines": 200
+    },
+    {
+      "category": "Non-Small Cell Lung Carcinoma",
+      "n_cell_lines": 91
+    }
+  ],
+  "notes": [
+    "Sanger model_id is the join key; cell-line names are not used for joins.",
+    "Held-out prediction CSVs are original test-split outputs, not predictions from the final refitted model.",
+    "Subgroup metrics are descriptive; the validation split was at cell-line level rather than independent patient/parent level.",
+    "Confirmed LUAD is included only when explicit Cell Model Passports histology metadata classifies a Lung/NSCLC model as adenocarcinoma."
+  ]
+}

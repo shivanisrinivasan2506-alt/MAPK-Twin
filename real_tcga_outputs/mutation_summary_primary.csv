@@ -1,0 +1,5 @@
+gene,n_samples,n_profiled,n_mutated,n_no_detected_mutation,n_unknown,mutated_fraction_of_profiled
+EGFR,566,566,69,497,0,0.12190812720848057
+KRAS,566,566,168,398,0,0.2968197879858657
+BRAF,566,566,41,525,0,0.07243816254416961
+NF1,566,566,64,502,0,0.11307420494699646

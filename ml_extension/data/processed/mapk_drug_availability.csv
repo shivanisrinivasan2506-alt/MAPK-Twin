@@ -1,0 +1,27 @@
+drug_name,putative_target,pathway_name,n_cell_lines,n_rows
+PD0325901,"MEK1, MEK2",ERK MAPK signaling,963,963
+Selumetinib,"MEK1, MEK2",ERK MAPK signaling,962,962
+Lapatinib,"EGFR, ERBB2",EGFR signaling,961,961
+Sapitinib,"EGFR, ERBB2, ERBB3",EGFR signaling,961,961
+AZD3759,EGFR,EGFR signaling,961,961
+Trametinib,"MEK1, MEK2",ERK MAPK signaling,961,961
+Afatinib,"EGFR, ERBB2",EGFR signaling,961,961
+SCH772984,"ERK1, ERK2",ERK MAPK signaling,959,959
+Ulixertinib,"ERK1, ERK2",ERK MAPK signaling,958,958
+Axitinib,"PDGFR, KIT, VEGFR",RTK signaling,956,956
+PLX-4720,BRAF,ERK MAPK signaling,956,956
+Gefitinib,EGFR,EGFR signaling,953,953
+Cediranib,"VEGFR, FLT1, FLT2, FLT3, FLT4, KIT, PDGFRB",RTK signaling,953,953
+Sorafenib,"PDGFR, KIT, VEGFR, RAF","Other, kinases",953,953
+Osimertinib,EGFR,EGFR signaling,952,952
+Erlotinib,EGFR,EGFR signaling,950,950
+Dabrafenib,BRAF,ERK MAPK signaling,949,949
+VX-11e,ERK2,ERK MAPK signaling,949,949
+Foretinib,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",RTK signaling,948,948
+Motesanib,"VEGFR, RET, KIT, PDGFR",RTK signaling,944,944
+Refametinib,"MEK1, MEK2",ERK MAPK signaling,942,942
+SB590885,BRAF,ERK MAPK signaling,939,939
+KRAS (G12C) Inhibitor-12,KRAS (G12C),ERK MAPK signaling,891,891
+GSK2606414,PERK,Metabolism,883,883
+ERK_6604,"ERK1,ERK2",ERK MAPK signaling,715,715
+ERK_2440,"ERK1,ERK2",ERK MAPK signaling,715,715

@@ -1,0 +1,21 @@
+{
+  "mutation_coverage": {
+    "mode": "WES_SEQUENCED_LIST",
+    "explanation": "meta_mutations describes whole-exome sequencing and the panel matrix assigns no gene panel (all 566 mutation-profile entries are the whole-exome designation WXS, not a panel ID: no panel definition is requested): sequenced-list samples treated as covered for all target genes. This is an assay-level whole-exome coverage assumption, NOT independently measured per-gene or per-base coverage.",
+    "panels_used": [],
+    "missing_panel_definitions": [],
+    "n_sequenced_samples": 566,
+    "n_wxs_entries": 566,
+    "n_wxs_in_sequenced_list": 566,
+    "wxs_matches_sequenced_list": true,
+    "coverage_basis": "assay_level_whole_exome_assumption",
+    "per_gene_depth_verified": false
+  },
+  "cna": {
+    "mode": "auto",
+    "used": true,
+    "reason": "validated discrete GISTIC",
+    "n_cna_profiled": 511,
+    "stable_id": "gistic"
+  }
+}

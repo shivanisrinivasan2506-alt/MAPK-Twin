@@ -1,0 +1,10 @@
+{
+  "status": "PENDING_OFFICIAL_HISTOLOGY_REFRESH",
+  "source_available_in_bundle": "Processed Cell Model Passports feature table (broad tissue and cancer_type only)",
+  "official_histology_api": "https://api.cellmodelpassports.sanger.ac.uk/models/{model_id}?include=sample,sample.tissue,sample.cancer_type,sample.patient",
+  "official_documentation": "https://depmap.sanger.ac.uk/documentation/api/endpoints/",
+  "n_nsclc_models": 91,
+  "n_confirmed_luad": 0,
+  "n_nsclc_histology_unresolved": 91,
+  "note": "No per-model histology was fetched in the build environment. All NSCLC rows remain unresolved. Run python -m ml_extension.fetch_histology_metadata on a network-enabled machine to query the official API."
+}

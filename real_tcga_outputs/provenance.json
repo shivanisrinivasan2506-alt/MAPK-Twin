@@ -1,0 +1,23 @@
+{
+  "generated_utc_date": "2026-12-15",
+  "study_id": "luad_tcga_pan_can_atlas_2018",
+  "datahub_commit": "d5f07cdbc33a25089222f91c6ec07a972da783a4",
+  "uploaded_inputs": {
+    "eligible_sample_master.csv": {
+      "sha256": "8220cf4cf524411f266b096b34eb392d50ae7c7eeab19d4787b7f1151f801319",
+      "bytes": 109594
+    },
+    "curated_mutation_table.csv (pre-policy)": {
+      "sha256": "4de08e6e580bbf61ecfd2773d8ae6469fc89df10822f249337549facd4bb0626",
+      "bytes": 849971
+    },
+    "patient_mutation_profiles.csv (pre-policy)": {
+      "sha256": "2d3ffc7dedb09ff27d26381ea5cad9d912e0081bafad1bac0ad3e1435ecdea78",
+      "bytes": 135831
+    },
+    "coverage_decision.json": {
+      "sha256": "226e5ee1ae5c8a348d2086d1cb1d674f7715dad2c77d8af2ea3580d89e19b404",
+      "bytes": 920
+    }
+  }
+}

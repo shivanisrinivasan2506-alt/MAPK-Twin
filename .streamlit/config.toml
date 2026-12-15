@@ -1,0 +1,15 @@
+# Defining both [theme.light] and [theme.dark] makes Streamlit's built-in
+# Settings menu (⋮ top right → Settings → Theme) offer Light / Dark / Use system.
+[theme.light]
+primaryColor = "#0F7C8F"
+backgroundColor = "#EEF1FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1F3A44"
+font = "sans serif"
+
+[theme.dark]
+primaryColor = "#4FC3D6"
+backgroundColor = "#1A1936"
+secondaryBackgroundColor = "#23244A"
+textColor = "#E6EAF5"
+font = "sans serif"

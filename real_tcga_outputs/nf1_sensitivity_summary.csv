@@ -1,0 +1,15 @@
+metric,value
+total_patients,566
+total_unique_samples,566
+potential_nf1_splice_records,12
+patients_with_potential_nf1_variant,12
+supported_nf1_loss_records,28
+patients_with_supported_nf1_loss,24
+potential_only_nf1_patients,11
+patients_with_supported_and_potential_nf1,1
+primary_potential_only_nf1_loss_unknown,11
+primary_supported_overlap_nf1_loss_on,1
+sensitivity_potential_carriers_nf1_loss_on,12
+cna_profiled_samples,511
+cna_not_profiled_samples,55
+all_evidence_pending_external_verification,396

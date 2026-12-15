@@ -1,0 +1,15 @@
+pandas>=2.0
+numpy>=1.24
+plotly>=5.18
+# >=1.51.0: app.py uses st.plotly_chart(width="stretch"); 1.50.0 only has use_container_width
+# (verified by inspecting the 1.50.0 and 1.51.0 wheels). st.dataframe(width="stretch") needs >=1.48.
+streamlit>=1.51.0
+openpyxl>=3.1      # Excel dictionaries written by the pipeline
+pytest>=8.0
+
+# ML model bundles were serialized with this exact version; do not change without re-exporting models.
+scikit-learn==1.9.1
+joblib>=1.4
+scipy>=1.10
+matplotlib>=3.7
+requests>=2.31

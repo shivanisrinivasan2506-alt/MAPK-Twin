@@ -1,0 +1,9 @@
+{
+  "luad_tcga_pan_can_atlas_2018": {
+    "mutation_sample_list": 566,
+    "cna_case_list": 511,
+    "mutation_profile": "whole-exome sequencing",
+    "cna_datatype": "DISCRETE (GISTIC)",
+    "provenance": "Values a reviewer observed on the study version they inspected (and that the small meta/case-list files agreed with on 2026-12-14 at the DataHub master commit d5f07cdb...). Used for WARN-only comparison. They are NOT invariants: the pipeline reads the counts from the pinned version's own files."
+  }
+}

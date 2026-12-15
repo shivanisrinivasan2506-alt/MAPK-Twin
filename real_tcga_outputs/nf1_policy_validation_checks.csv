@@ -1,0 +1,15 @@
+check,status,detail
+primary_cohort_rows_566,PASS,566 rows
+sensitivity_cohort_rows_566,PASS,566 rows
+same_sample_ids_across_scenarios,PASS,primary and sensitivity sample sets compared
+primary_unique_sample_ids,PASS,566 unique
+potential_nf1_splice_records_12,PASS,12 records
+11_canonical_splice_junction_records,PASS,11 canonical positional descriptors
+1_noncanonical_plus5_to_plus8_record,PASS,1 noncanonical positional descriptors
+all_potential_nf1_annotations_unmapped_primary,PASS,potential variants have blank primary boolean_feature
+potential_only_primary_nf1_unknown_11,PASS,11 NF1_loss UNKNOWN
+primary_nf1_loss_on_supported_24,PASS,24 NF1_loss ON
+sensitivity_nf1_loss_on_35,PASS,35 NF1_loss ON
+potential_carriers_nf1_status_mutated,PASS,potential carriers retain NF1_Status=MUTATED
+cna_not_profiled_55_preserved,PASS,55 CNA NOT_PROFILED
+all_evidence_pending_external_verification,PASS,396/396 records
