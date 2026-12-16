@@ -1,6 +1,6 @@
 :root {
-  --teal:#4FC3D6; --ink:#EEF1FA; --muted:#B3BAD6; --line:#363866; --card:#23244A; --blue:#2E9BEA;
-  --chip:rgba(35,36,74,.72); --label:#B3BAD6; --tag:#33376B; --btn-bg:#2B2D5A; --btn-line:#44477D;
-  --shadow:0 1px 3px rgba(0,0,0,.35), 0 8px 26px rgba(0,0,0,.25);
-  --bg:linear-gradient(135deg,#14213F 0%,#241F4D 52%,#3A2A66 100%);
+  --teal:#A99BFF; --ink:#F2F1FA; --muted:#C3C6E4; --line:#34375A; --card:#1F2136; --blue:#8B7BFF;
+  --chip:rgba(31,33,54,.85); --label:#C3C6E4; --tag:#2D3052; --btn-bg:#2A2D4A; --btn-line:#45497A;
+  --shadow:0 1px 3px rgba(0,0,0,.40), 0 8px 24px rgba(0,0,0,.28);
+  --bg:linear-gradient(180deg,#14152A 0%,#1A1B33 100%);
 }
